@@ -1,2 +1,2 @@
-# Spurer Mraio Bros
-Reproduction of Super Mario Bros. on the NES
+# Spurer Mraio Maker
+Utility for making levels in Spurer Mraio Bros.
